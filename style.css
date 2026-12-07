@@ -431,3 +431,69 @@ html[data-theme="dark"] h3 {
   outline-offset: 3px;
 }
 
+
+/* LIVE MARKET IHSG */
+.market-section {
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+
+.market-card {
+  background: var(--card-color);
+  color: var(--text-color);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 20px;
+}
+
+.market-heading,
+.market-value,
+.market-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.market-label {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.market-heading h2 {
+  margin: 5px 0 0;
+  font-size: 22px;
+}
+
+.market-status {
+  font-size: 11px;
+  color: #64748b;
+}
+
+.market-value {
+  margin: 22px 0;
+  align-items: baseline;
+  flex-wrap: wrap;
+}
+
+.market-value strong {
+  font-size: 30px;
+  letter-spacing: -1px;
+}
+
+.market-value span {
+  font-size: 14px;
+  color: #64748b;
+}
+
+.market-footer {
+  border-top: 1px solid var(--border-color);
+  padding-top: 12px;
+  font-size: 11px;
+  color: #64748b;
+  flex-wrap: wrap;
+}
+
+
