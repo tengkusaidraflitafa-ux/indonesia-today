@@ -90,3 +90,28 @@ document.addEventListener("keydown", (event) => {
 
 updateJakartaClock();
 window.setInterval(updateJakartaClock, 60_000);
+// DARK MODE & LIGHT MODE
+const themeToggle = document.getElementById("theme-toggle");
+const htmlElement = document.documentElement;
+
+function updateThemeButton() {
+  const isDark = htmlElement.getAttribute("data-theme") === "dark";
+
+  themeToggle.textContent = isDark ? "☀️" : "🌙";
+  themeToggle.setAttribute(
+    "aria-label",
+    isDark ? "Aktifkan light mode" : "Aktifkan dark mode"
+  );
+}
+
+updateThemeButton();
+
+themeToggle.addEventListener("click", () => {
+  const currentTheme = htmlElement.getAttribute("data-theme");
+  const newTheme = currentTheme === "dark" ? "light" : "dark";
+
+  htmlElement.setAttribute("data-theme", newTheme);
+  localStorage.setItem("theme", newTheme);
+
+  updateThemeButton();
+});
