@@ -366,3 +366,43 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 3px solid 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* LIGHT MODE & DARK MODE */
+
+:root {
+  color-scheme: light;
+  --bg-color: #f4f6f9;
+  --text-color: #202938;
+  --card-color: #ffffff;
+  --border-color: #e1e5eb;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-color: #111827;
+  --text-color: #f3f4f6;
+  --card-color: #1f2937;
+  --border-color: #374151;
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color .3s, color .3s;
+}
+
+html[data-theme="dark"] .card,
+html[data-theme="dark"] article,
+html[data-theme="dark"] .news-card {
+  background-color: var(--card-color);
+  color: var(--text-color);
+  border-color: var(--border-color);
+}
+
+html[data-theme="dark"] p,
+html[data-theme="dark"] h1,
+html[data-theme="dark"] h2,
+html[data-theme="dark"] h3 {
+  color: var(--text-color);
+}
+
