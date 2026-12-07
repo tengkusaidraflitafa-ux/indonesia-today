@@ -74,6 +74,43 @@
       <a href="#headline">Baca berita <span aria-hidden="true">↗</span></a>
     </section>
 
+    
+<!-- LIVE MARKET IHSG -->
+<section class="container market-section">
+  <div class="market-card">
+    <div class="market-heading">
+      <div>
+        <span class="market-label">PASAR INDONESIA</span>
+        <h2>IHSG</h2>
+      </div>
+      <span class="market-status">TRADINGVIEW</span>
+    </div>
+
+    <div class="tradingview-widget-container">
+      <div class="tradingview-widget-container__widget"></div>
+      <script
+        type="text/javascript"
+        src="https://s3.tradingview.com/external-embedding/embed-widget-symbol-info.js"
+        async
+      >
+      {
+        "symbol": "IDX:COMPOSITE",
+        "width": "100%",
+        "locale": "id",
+        "colorTheme": "light",
+        "isTransparent": true
+      }
+      </script>
+    </div>
+
+    <div class="market-footer">
+      <span>Indeks Harga Saham Gabungan</span>
+      <span>Data dari TradingView</span>
+    </div>
+  </div>
+</section>
+
+
     <section class="container hero-section" id="headline" aria-labelledby="headline-title">
       <div class="hero-copy">
         <div class="eyebrow"><span class="eyebrow-line"></span> SENIN, 7 DESEMBER 2026 <span class="eyebrow-separator">/</span> NASIONAL</div>
